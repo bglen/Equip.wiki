@@ -1,6 +1,6 @@
 Our market approach will be through a grass-roots marketing strategy in which social media and the community of Makers is leveraged to sell Project Source. 
 
-Social Networks for Outreach 
+### Social Networks for Outreach 
 1. Instagram Page 
 2. Facebook Page 
 3. Twitter 
@@ -10,7 +10,7 @@ Social Networks for Outreach
 7. Dev Post 
 8. Reddit 
 
-Business Side Marketing  
+### Business Side Marketing  
 1. Crunchbase 
 2. Hackernews
 3. Mashable 
