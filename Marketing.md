@@ -1,2 +1,1 @@
-tehtaf
-adfdafa
+Our market approach will be through a grass-roots marketing strategy in which social media and the community of Makers is leveraged to sell Project Source. 
