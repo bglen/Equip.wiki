@@ -1,3 +1,3 @@
 ## Quick Links:
 
-[Styleguide] (https://github.com/bglen/ProjectSource/wiki/Company-Style-Guide)
+[Style Guide](https://github.com/bglen/ProjectSource/wiki/Company-Style-Guide)
