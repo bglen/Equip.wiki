@@ -19,6 +19,14 @@ The go server source code is located at: `backend_server/main.go`
 * createAccount
 * deleteAccount
 
+## MariaDB Database Mangement
+
+MariaDB is an open-source fork of MySQL that is more optimized, uses less RAM, and is more suited for a scaleable database.
+
+[https://mariadb.org/](https://mariadb.org/)
+
 ### Research Articles:
 
-
+[https://blog.narenarya.in/build-rest-api-go-mysql.html](https://blog.narenarya.in/build-rest-api-go-mysql.html)
+[https://www.codementor.io/codehakase/building-a-restful-api-with-golang-a6yivzqdo](https://www.codementor.io/codehakase/building-a-restful-api-with-golang-a6yivzqdo)
+[https://medium.com/@gautamprajapati/writing-a-simple-e-commerce-website-api-in-go-programming-language-9f671324b4dd](https://medium.com/@gautamprajapati/writing-a-simple-e-commerce-website-api-in-go-programming-language-9f671324b4dd)
