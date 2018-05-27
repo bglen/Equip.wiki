@@ -1,12 +1,16 @@
 # Backend API Server
 
+The backend server shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the projectSource.sublime-project file.
+
 ## Go Programming Language
 
 [Effective Go Programming](https://golang.org/doc/effective_go.html#introduction)
 
-## MySQL Database
+## SQL Database
 
-# Frontend Desktop and Mobile Website
+# Frontend Desktop, Mobile Website, and Static Marketing Website
+
+The frontend client side shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the projectSource.sublime-project file.
 
 ## Javascript
 
@@ -14,12 +18,16 @@
 
 ## HTML
 
-# iPhone App
+# iOS App
+
+The iOS release shall be developed natively on MacOS using the Xcode IDE and Interface Builder. A seperate git repository for the iPhone App shall be updated directly through Xcode's GitHub integration, and not through a terminal window or the desktop version of GitHub.
 
 ## Objective-C
 
 ## Swift
 
 # Android App
+
+The Android release shall be developed through Android Studio using a separate git repository.
 
 ## Java
