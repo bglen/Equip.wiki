@@ -1,5 +1,7 @@
 Our market approach will be through a grass-roots marketing strategy in which social media and the community of Makers is leveraged to sell Project Source. 
 
+**Marketing Research should be posted** [**here.**](https://github.com/bglen/ProjectSource/wiki/Marketing-Research)
+
 ### Social Networks for Outreach 
 1. Instagram Page 
 2. Facebook Page 
