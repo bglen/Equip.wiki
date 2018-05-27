@@ -5,6 +5,9 @@ This is where contributors will find detailed information about each of the diff
 [Company Style Guide](https://github.com/bglen/ProjectSource/wiki/Company-Style-Guide)
 
 Backend Server and Database
+
 Desktop Front End
+
 Android Mobile App
+
 iPhone Mobile App
