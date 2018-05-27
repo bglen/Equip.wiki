@@ -6,6 +6,8 @@ This is where contributors will find detailed information about each of the diff
 
 [App Overview and Functionality Discussion](https://github.com/bglen/ProjectSource/wiki/Functionality)
 
+[Marketing Strategy](https://github.com/bglen/ProjectSource/wiki/Marketing)
+
 [Roadmap and Timeline](https://github.com/bglen/ProjectSource/wiki/Roadmap)
 
 [Company Style Guide](https://github.com/bglen/ProjectSource/wiki/Company-Style-Guide)
