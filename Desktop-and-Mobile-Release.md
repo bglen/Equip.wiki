@@ -1,1 +1,1 @@
-todo.
+**Note: this page pertains to the front end client side aspects of the desktop and mobile release. See the Backend page for information on server and hosting**
