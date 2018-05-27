@@ -6,8 +6,8 @@ This is where contributors will find detailed information about each of the diff
 
 Backend Server and Database
 
-Desktop Front End
+[Desktop and Mobile Website](https://github.com/bglen/ProjectSource/wiki/Desktop-and-Mobile-Release)
 
-Android Mobile App
+[Android Mobile App](https://github.com/bglen/ProjectSource/wiki/Android-Release)
 
-iPhone Mobile App
+[iOS Mobile App](https://github.com/bglen/ProjectSource/wiki/iOS-Release)
