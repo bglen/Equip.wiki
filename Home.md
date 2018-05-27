@@ -2,9 +2,11 @@
 
 This is where contributors will find detailed information about each of the different modules that make up ProjectSource. Here are some helpful links:
 
+[App Overview and Functionality Discussion](https://github.com/bglen/ProjectSource/wiki/Functionality)
+
 [Company Style Guide](https://github.com/bglen/ProjectSource/wiki/Company-Style-Guide)
 
-Backend Server and Database
+[Backend Server and Database](https://github.com/bglen/ProjectSource/wiki/Backend)
 
 [Desktop and Mobile Website](https://github.com/bglen/ProjectSource/wiki/Desktop-and-Mobile-Release)
 
