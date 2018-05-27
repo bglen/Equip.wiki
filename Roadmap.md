@@ -4,7 +4,7 @@
 
 ### May 20th, Start of Project, 2 months to MakerFaire
 - find a server (DONE)
-- setup Communications and Repositories (IN PROGRESS)
+- setup Communications and Repositories (DONE)
 - create static marketing page (IN PROGRESS)
 - create backend GO server version 1 (DONE)
 - Ability to SSH into hosting server
