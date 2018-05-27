@@ -30,6 +30,6 @@ The iOS release shall be developed natively on MacOS using the Xcode IDE and Int
 
 The Android release shall be developed through Android Studio using a separate git repository, using Android Studio's git integration. To set up git integration:
 
-'VCS Menu > Git > Share on GitHub.'
+> VCS Menu > Git > Share on GitHub.
 
 ## Java
