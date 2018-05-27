@@ -6,8 +6,8 @@
 - find a server (DONE)
 - setup Communications and Repositories (DONE)
 - create static marketing page (IN PROGRESS)
-- create backend GO server version 1 (DONE)
-- Ability to SSH into hosting server
+- create backend GO API server version 1 (DONE)
+- Ability to SSH into hosting server(IN PROGRESS)
 
 ### June 10th, 3 weeks after start
 - Scaleable Backend Go Server complete
