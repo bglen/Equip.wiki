@@ -1,4 +1,4 @@
-Note: all contributors must read and be familiar with the coding style resources posted under the languages of which they contribute to.
+**Note: all contributors must read and be familiar with the coding style resources posted under the languages of which they contribute to.**
 
 # Backend API Server
 
