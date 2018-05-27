@@ -6,16 +6,24 @@
 - find a server (DONE)
 - setup Communications and Repositories (IN PROGRESS)
 - create static marketing page (IN PROGRESS)
-- create backend GO server version 1 (IN PROGRESS)
+- create backend GO server version 1 (DONE)
+- Ability to SSH into hosting server
+
+### June 10th
+- working Frontend interacting with Backend Database server
+  - retrieve and send data securely with packet and cookie authentication
+- start creation of accounts and account management
+- Finalize core functionality of MVP
 
 ### June 30th, 1 month to MakerFaire
 - Name and Logo determined
 - social media promotion and sites set up
+- 1st Project and Account listed on experimental MVP
+- start creation of Android and iOS Apps(Mobile development lagging 1 month behind desktop website)
 
 ### July 28th, MakerFaire Detroit
 - Name and Logo setup
 - First Wave of Marketing
-  - social media promotion and sites set up
   - business cards to hand out at MakerFaire
 - Complete and working static marketing page
   - static page highlights the choose color pallete and "vibe" of the MVP
