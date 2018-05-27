@@ -31,6 +31,6 @@
   - static page highlights the choose color pallete and "vibe" of the MVP
 - Version 1 of MVP complete
 
-### September, 
+### September, TBA
 - limited beta has been released invitation-style
-- 
+- transfer from self-hosting on dev server to paid hosting
