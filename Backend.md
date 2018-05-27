@@ -25,6 +25,8 @@ MariaDB is an open-source fork of MySQL that is more optimized, uses less RAM, a
 
 [https://mariadb.org/](https://mariadb.org/)
 
+## DNS Redirect Setup:
+
 ### Research Articles:
 
 [https://blog.narenarya.in/build-rest-api-go-mysql.html](https://blog.narenarya.in/build-rest-api-go-mysql.html)
