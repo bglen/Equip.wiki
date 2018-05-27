@@ -2,7 +2,7 @@
 
 # Backend API Server
 
-The backend server shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the projectSource.sublime-project file.
+The backend server shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the `projectSource.sublime-project` file.
 
 ## Go Programming Language
 
@@ -12,7 +12,7 @@ The backend server shall be written using [Sublime Text 3](https://www.sublimete
 
 # Frontend Desktop, Mobile Website, and Static Marketing Website
 
-The frontend client side shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the projectSource.sublime-project file.
+The frontend client side shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the `projectSource.sublime-project` file.
 
 ## Javascript
 
