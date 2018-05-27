@@ -1,3 +1,5 @@
+Note: all contributors must read and be familiar with the coding style resources posted under the languages of which they contribute to.
+
 # Backend API Server
 
 The backend server shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the projectSource.sublime-project file.
