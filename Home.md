@@ -2,7 +2,7 @@
 
 This is where contributors will find detailed information about each of the different modules that make up ProjectSource. Here are some helpful links:
 
-[###Contributing to the Wiki](https://github.com/bglen/ProjectSource/wiki/Contributing)
+[**Contributing to the Wiki**](https://github.com/bglen/ProjectSource/wiki/Contributing)
 
 ### Quick Reference:
 
