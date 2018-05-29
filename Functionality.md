@@ -5,13 +5,15 @@ _**This page is dedicated to outline the core functionality of the app and websi
   - Sign In / Registration
   - Secure Packet Authentication and Account Information Protection
   - Ultra basic profile with outline/links to your projects
-  - 
+
 - **Project Browser**
   - Simple, Media focused
   - description
+
 - **Resume View** where a single project is focused on, and a link can be provided for employers, schools to view
   - minimalistic, no ads, no links to other projects
   - professional look
+
 - **Pocket**, where you can save interesting projects to read later, use as inspiration, etc.
   - On mobile, your pocket is saved offline to read without internet access
 
