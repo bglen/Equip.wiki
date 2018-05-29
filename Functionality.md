@@ -8,7 +8,7 @@ _**This page is dedicated to outline the core functionality of the app and websi
   - 
 - Project Browser
   - Simple, Media focused
-  - "Resume View" where a single project is focused on,
+  - "Resume View" where a single project is focused on, and a link can be provided for employers, schools to view
   - description
 - "Pocket", where you can save interesting projects to read later, use as inspiration, etc.
   - On mobile, your pocket is saved offline to read without internet access
