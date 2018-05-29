@@ -8,7 +8,7 @@ _**This page is dedicated to outline the core functionality of the app and websi
 
 - **Project Browser**
   - Simple, Media focused
-  - description
+  - description with price, time, materials, machinery etc.
 
 - **Resume View**
   - a single project is focused on, and a link can be provided for employers, schools to view
