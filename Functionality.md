@@ -28,3 +28,4 @@ _**This page is dedicated to outline the core functionality of the app and websi
 ## Future Planned Functionality
 - Accounts
   - Sign In with Facebook
+- Search feature
