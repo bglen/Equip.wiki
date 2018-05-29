@@ -3,7 +3,7 @@
 This is where contributors will find detailed information about each of the different modules that make up ProjectSource. Here are some helpful links:
 
 [**Contributing to the Wiki**](https://github.com/bglen/ProjectSource/wiki/Contributing)
-
+[**Contributing to the Codebase**](https://github.com/bglen/ProjectSource/wiki/Contributing-To-The-Codebase)
 ### Quick Reference:
 
 [App Overview and Functionality Discussion](https://github.com/bglen/ProjectSource/wiki/Functionality)
