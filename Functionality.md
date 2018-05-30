@@ -6,7 +6,7 @@ _**This page is dedicated to outline the core functionality of the app and websi
   - Secure Packet Authentication and Account Information Protection
   - Ultra basic profile with outline/links to your projects
 
-- **Search feature**
+- **Search Feature**
     - Tag-based, preferably using existing package
 
 - **Project Browser**
