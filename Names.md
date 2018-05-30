@@ -24,3 +24,6 @@
 * Cuttingboard
 * ProjectSource
 * ProjectSpace
+* ProjectHub
+* CraftSpace
+* CraftHub
