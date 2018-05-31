@@ -10,6 +10,8 @@ All the platforms, including the mobile app versions, will access the same scala
 
 ## GoLang RESTful API Server for MVP Rollout
 
+[**Click here to learn the Golang Programming Language**](https://legacy.gitbook.com/book/astaxie/build-web-application-with-golang/details)
+
 The go server source code is located at: `backend_server/main.go`
 
 **Here is a list of endpoint functionality for the API Server:**
