@@ -1,5 +1,7 @@
 **Note: this page pertains to the front end client side aspects of the desktop and mobile release. See the Backend page for information on server and hosting**
 
+**Codebase found at** [**bglen/ProjectSourceWeb**](https://github.com/bglen/ProjectSourceWeb)
+
 ### Open Source Book on learning Go:
 * [https://legacy.gitbook.com/book/astaxie/build-web-application-with-golang/details](https://legacy.gitbook.com/book/astaxie/build-web-application-with-golang/details)
 
