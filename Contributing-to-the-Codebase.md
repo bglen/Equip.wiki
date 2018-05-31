@@ -8,9 +8,9 @@ Your contributions to the codebase start with your fork of the main repository,
 
 `bglen/ProjectSource` for the Static Marketing Site
 
-'bglen/ProjectSourceWeb' for the desktop and mobile web sites
+`bglen/ProjectSourceWeb` for the desktop and mobile web sites
 
-'bglen/ProjectSourceAndroid' for the Android Release
+`bglen/ProjectSourceAndroid` for the Android Release
 
 In your github fork, you need to keep your master branch clean, by clean I mean without any changes, like that you can create at any time a branch from your master. **Each time that you want to commit a bug or a feature, you need to create a branch for it, which will be a copy of your master branch.**
 
