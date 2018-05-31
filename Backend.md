@@ -4,11 +4,11 @@
 ## Backend Server Stack
 The Backend Server stack looks as follows:
 
-`{mariaDB Database Management} <-> {Go RESTful API Server} <-> (Authenticated Requests) <-> {Platform Specific Client}`
+`{mariaDB Database Management} <-> {GoLang API Server} <-> (Authenticated Requests) <-> {Platform Specific Client}`
 
 All the platforms, including the mobile app versions, will access the same scalable Go Server to send authenticated requests.
 
-## RESTful API Server for MVP Rollout
+## GoLang RESTful API Server for MVP Rollout
 
 The go server source code is located at: `backend_server/main.go`
 
