@@ -1,6 +1,8 @@
 
 **Codebase found at** [**bglen/ProjectSourceWeb**](https://github.com/bglen/ProjectSourceWeb)
 
+**_Note: We might migrate Platform specific information to that platform repository's respective wiki in the future._**
+
 ## Backend Server Stack
 The Backend Server stack looks as follows:
 
