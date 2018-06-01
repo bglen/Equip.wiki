@@ -14,6 +14,8 @@ The backend server shall be written using [Sublime Text 3](https://www.sublimete
 
 The frontend client side shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the `projectSource.sublime-project` file.
 
+Layout plans for the website: https://www.pinterest.com/literry7799/projectsource-ideas/
+
 ## Javascript
 
 ## CSS / SCSS
