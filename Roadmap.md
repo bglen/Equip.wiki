@@ -7,16 +7,16 @@
 - setup Communications and Repositories (DONE)
 - create static marketing page (IN PROGRESS)
 - create backend GO API server version 1 (DONE)
-- Ability to SSH into hosting server(IN PROGRESS)
+- Ability to SSH into hosting server(DONE)
 
 ### June 10th, 3 weeks after start
-- Scaleable Backend Go Server complete
-- Name and Logo determined
+- Scaleable Backend Go Server complete(IN PROGRESS)
+- Name and Logo determined(IN PROGRESS)
 - social media promotion and sites set up
-- working Frontend interacting with Backend Database server
+- working Frontend(basic) interacting with Backend Database server
   - retrieve and send data securely with packet and cookie authentication
 - start creation of accounts and account management
-- Finalize core functionality of MVP
+- Finalize core functionality of MVP(IN PROGRESS)
 
 ### June 30th, 1 month to MakerFaire
 - 1st Project and Account listed on experimental MVP
