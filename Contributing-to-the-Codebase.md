@@ -1,3 +1,5 @@
+Before starting, please read the [company style guide](https://github.com/bglen/ProjectSource/wiki/Company-Style-Guide) and download and install all neccesary packages, libraries, git, IDEs, and other tools that you will need in order to contribute meaningfully.
+
 ## GitHub Flow
 
 [Introduction to GitHub Flow](https://guides.github.com/introduction/flow/)
