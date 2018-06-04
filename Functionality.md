@@ -19,6 +19,11 @@ _**This page is dedicated to outline the core functionality of the app and websi
   - able to download as pdf
   - professional look
 
+- **Progress Tracking and Goals
+  - designed to help with the completion of projects
+  - email or notification alerts
+  - unfinished projects can be posted on ProjectSource
+
 - **Portfolio View**
   - effectivly a CV for your projects
   - permanet link for each account that can be shared with employers, schools
