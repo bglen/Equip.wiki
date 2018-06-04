@@ -18,7 +18,7 @@
 - start creation of accounts and account management
 - Finalize core functionality of MVP(IN PROGRESS)
 
-## June 17th, 4 weeks after start
+### June 17th, 4 weeks after start
 - Backend Server is hardened
 - Frontend Layout is finalized
 - accounts and SQL database are up and running
