@@ -1,39 +1,46 @@
 **Note: all contributors must read and be familiar with the coding style resources posted under the languages of which they contribute to.**
 
-# Backend API Server
+# Visual Style, Themes, Graphics, and Logos
 
-The backend server shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the `projectSource.sublime-project` file.
-
-## Go Programming Language
-
-[Effective Go Programming](https://golang.org/doc/effective_go.html#introduction)
-
-## SQL Database
-
-# Frontend Desktop, Mobile Website, and Static Marketing Website
-
-The frontend client side shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the `projectSource.sublime-project` file.
+## Desktop and Mobile Site
 
 Layout plans for the website: https://www.pinterest.com/literry7799/projectsource-ideas/
 
-## Javascript
+## Mobile Apps
 
-## CSS / SCSS
+# Codebase Style Guide
+## Backend API Server
 
-## HTML
+The backend server shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the `projectSource.sublime-project` file.
 
-# iOS App
+### Go Programming Language
+
+[Effective Go Programming](https://golang.org/doc/effective_go.html#introduction)
+
+### SQL Database
+
+## Frontend Desktop, Mobile Website, and Static Marketing Website
+
+The frontend client side shall be written using [Sublime Text 3](https://www.sublimetext.com/), by accessing the `projectSource.sublime-project` file.
+
+### Javascript
+
+### CSS / SCSS
+
+### HTML
+
+## iOS App
 
 The iOS release shall be developed natively on MacOS using the Xcode IDE and Interface Builder. A seperate git repository for the iPhone App shall be updated directly through Xcode's GitHub integration, and not through a terminal window or the desktop version of GitHub.
 
-## Objective-C
+### Objective-C
 
-## Swift
+### Swift
 
-# Android App
+## Android App
 
 The Android release shall be developed through Android Studio using a separate git repository, using Android Studio's git integration. To set up git integration:
 
 > VCS Menu > Git > Share on GitHub
 
-## Java
+### Java
