@@ -7,8 +7,10 @@ _**This page is dedicated to outline the core functionality of the app and websi
   - Ultra basic profile with outline/links to your projects
   - Create a New Project
      - Upload Pictures, Files, Video
-     - Description
-     - Goals
+     - Add Description
+     - Add Goals
+  - Delete Project
+     - Confirm request
 
 - **Search Feature**
     - Tag-based, preferably using existing package
