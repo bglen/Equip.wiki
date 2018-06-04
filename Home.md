@@ -6,9 +6,9 @@ This is where contributors will find detailed information about each of the diff
 
 [**Contributing to the Codebase**](https://github.com/bglen/ProjectSource/wiki/Contributing-To-The-Codebase)
 
-[**Names List**](https://github.com/bglen/ProjectSource/wiki/Names)
-
 ### Quick Reference:
+
+[Name List](https://github.com/bglen/ProjectSource/wiki/Names)
 
 [App Overview and Functionality Discussion](https://github.com/bglen/ProjectSource/wiki/Functionality)
 
