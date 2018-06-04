@@ -18,6 +18,12 @@
 - start creation of accounts and account management
 - Finalize core functionality of MVP(IN PROGRESS)
 
+## June 17th, 4 weeks after start
+- Backend Server is hardened
+- Frontend Layout is finalized
+- accounts and SQL database are up and running
+- MVP Functionality inclusion has begun
+
 ### June 30th, 1 month to MakerFaire
 - 1st Project and Account listed on experimental MVP
 - Optimization for mobile visitors has begun
