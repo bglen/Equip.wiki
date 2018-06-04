@@ -5,11 +5,15 @@ _**This page is dedicated to outline the core functionality of the app and websi
   - Sign In / Registration
   - Secure Packet Authentication and Account Information Protection
   - Ultra basic profile with outline/links to your projects
+  - Create a New Project
+     - Upload Pictures, Files, Video
+     - Description
+     - Goals
 
 - **Search Feature**
     - Tag-based, preferably using existing package
 
-- **Project Browser**
+- **Project Browser and detailed Project View**
   - Simple, Media focused
   - description with price, time, materials, machinery etc.
 
@@ -19,7 +23,7 @@ _**This page is dedicated to outline the core functionality of the app and websi
   - able to download as pdf
   - professional look
 
-- **Progress Tracking and Goals
+- **Progress Tracking and Goals**
   - designed to help with the completion of projects
   - email or notification alerts
   - unfinished projects can be posted on ProjectSource
