@@ -6,9 +6,9 @@
 ## Backend Server Stack
 The Backend Server stack looks as follows:
 
-`{mariaDB Database Management} <-> {GoLang API Server} <-> (Authenticated Requests) <-> {Platform Specific Client}`
+`{mariaDB Database Management} <-> {Go REST API Server} <-> (Authenticated HTTP Requests) <-> {Platform Specific Client Session}`
 
-All the platforms, including the mobile app versions, will access the same scalable Go Server to send authenticated requests.
+All the platforms, including the mobile app versions, will access the same scalable Go Server to send authenticated requests. The setup and layout of the web server follows a Model-View-Controller style to server out html view templates, using controllers to interact with authenticated data stored as models.
 
 ## GoLang RESTful API Server for MVP Rollout
 
