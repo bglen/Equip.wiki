@@ -6,6 +6,8 @@
 
 Layout plans for the website: https://www.pinterest.com/literry7799/projectsource-ideas/
 
+The first verision of the front end shall utilize minimalistic, modern styling, with a light, colorful style guide. Loading between websites shall "imitate" the transitions of a dynamic website when reloading the page, to appear as a single page application(when it really isn't). [Here is an example of this.](https://css-tricks.com/examples/DynamicPage/#index.php)
+
 ## Mobile Apps
 
 # Codebase Style Guide
