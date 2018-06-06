@@ -10,6 +10,8 @@ The first verision of the front end shall utilize minimalistic, modern styling, 
 
 [Some minimalistic, yet colorful designs can be seen here.](https://themes.getbootstrap.com/)
 
+[Free Bootstrap color styles.](https://bootswatch.com/)
+
 ## Mobile Apps
 
 Bootstrap automatically designs the front end "mobile-first" and then adjusts for desktop use. Therefore the mobile app shall mimic the theme of the desktop version.
