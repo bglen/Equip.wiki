@@ -12,6 +12,7 @@ The first verision of the front end shall utilize minimalistic, modern styling, 
 
 ## Mobile Apps
 
+Bootstrap automatically designs the front end "mobile-first" and then adjusts for desktop use. Therefore the mobile app shall mimic the theme of the desktop version.
 # Codebase Style Guide
 ## Backend API Server
 
