@@ -1,5 +1,9 @@
 ## Welcome to the ProjectSource wiki!
 
+### Our Goal
+
+Our goal for ProjectSource is to create the best possible platform your personal projects. Whether it's sharing with the community, finding creativity, or keeping track of progress, ProjectSource is the best tool for your projects.
+
 This is where contributors will find detailed information about each of the different modules that make up ProjectSource. Here are some helpful links:
 
 [**Contributing to the Wiki**](https://github.com/bglen/ProjectSource/wiki/Contributing)
