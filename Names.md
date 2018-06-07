@@ -1,6 +1,6 @@
 **List of names(star the ones you like and add more):**
 
-* Makerplace
+* ~~Makerplace~~
 * Maker Marketplace
 * Tools R Us
 * Tools for Makers.
