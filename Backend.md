@@ -35,6 +35,10 @@ MariaDB is an open-source fork of MySQL that is more optimized, uses less RAM, a
 
 [https://mariadb.org/](https://mariadb.org/)
 
+## Seelog Logging and Configuration
+
+Although not yet implemented, we will use [Seelog](https://github.com/cihub/seelog/wiki) to easily log events that have occurred throughout execution.
+
 ## DNS Redirect Setup:
 
 ### Research Articles:
