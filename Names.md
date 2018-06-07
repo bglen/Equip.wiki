@@ -1,6 +1,5 @@
 **List of names(star the ones you like and add more):**
 ```
-~~
 * Tools for U.
 * Toolquip
 * Makers Toolbox - questionable
@@ -12,5 +11,4 @@
 * ToolStub
 * Requip
 * Retool.com
-~~
 ```
