@@ -1,33 +1,37 @@
 **List of names(star the ones you like and add more):**
 
 * ~~Makerplace~~
-* Maker Marketplace
-* Tools R Us
-* Tools for Makers.
+* ~~Maker Marketplace~~
+* ~~Tools R Us~~
+* ~~Tools for Makers.~~
 * Tools for U.
-* My garage is your garage.
-* Makers
+* ~~My garage is your garage.~~
+* ~~Makers~~
 * Toolquip
-* Makers Toolbox
-* Makers Toolchest
-* ToolboxForU
+* Makers Toolbox - questionable
+* Makers Toolchest - questionable
+* ~~ToolboxForU~~
 * ToolTracker
-* ToolTruck
-* Tools2U
-* HackerEquip
-* Equip
-* MakersMart
-* ToolBox
-* UsedToolbox
-* MyToolbox
-* MakersNetwork
-* Cuttingboard
-* ProjectSource
-* ProjectSpace
-* ProjectHub
-* CraftSpace
-* CraftHub
-* Postly
+* ~~ToolTruck~~
+* ~~Tools2U~~
+* Hacker~~E~~quip
+* ~~Equip~~
+* Chisel
+* ~~MakersMart~~
+* ~~ToolBox~~
+* ~~Toolbazarr.com~~
+* ~~UsedToolbox~~
+* ~~MyToolbox~~
+* GadgetStub
+* GadgetHub
+* ~~MakersNetwork~~
+* ~~Cuttingboard~~
+* ~~ProjectSource~~
+* ~~ProjectSpace~~
+* ~~ProjectHub~~
+* ~~CraftSpace~~
+* ~~CraftHub~~
+* ~~Postly
 * ProjectPost
 * ProjectTracker
 * ProjectOffer
@@ -36,5 +40,5 @@
 * IdeaSource
 * Project: Make
 * ProjectMate
-* IdeaStub
+* IdeaStub~~
 
