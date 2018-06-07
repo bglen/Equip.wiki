@@ -14,6 +14,8 @@ All the platforms, including the mobile app versions, will access the same scala
 
 [**Click here to learn the Golang Programming Language**](https://legacy.gitbook.com/book/astaxie/build-web-application-with-golang/details)
 
+[**Quick Start Guide to Writing Go Web Apps**](https://thewhitetulip.gitbooks.io/webapp-with-golang-anti-textbook)
+
 The go server source code is located at: `backend_server/main.go`
 
 **Here is a list of endpoint functionality for the API Server:**
