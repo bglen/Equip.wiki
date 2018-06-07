@@ -10,13 +10,15 @@
 - Ability to SSH into hosting server(DONE)
 
 ### June 10th, 3 weeks after start
-- Scaleable Backend Go Server complete(IN PROGRESS)
-- Name and Logo determined(IN PROGRESS)
-- social media promotion and sites set up
-- working Frontend(basic) interacting with Backend Database server
-  - retrieve and send data securely with packet and cookie authentication
-- start creation of accounts and account management
-- Finalize core functionality of MVP(IN PROGRESS)
+- Move to GitLabs(Wendell)
+- SSH in to server(Micheal)
+- Financial and Company Reasearch(Micheal)
+- Scaleable Backend Go Server complete(Brian)
+- Name and Logo determined(DONE)
+- social media promotion and sites set up(Terry)
+- working Frontend(basic) interacting with Backend Database server(Wendell)
+- start creation of accounts and account management(Brian)
+- Finalize core functionality of MVP(Everyone)
 
 ### June 17th, 4 weeks after start
 - Backend Server is hardened
