@@ -13,4 +13,4 @@ Notes for Terry:
 2.) Edit code in sublime, click save  
 3.) Commit via Github Desktop  
 4.) Push to origin via Github Desktop  
-5.) Go to site to see rendered changes
+5.) Go to [site](http://www.brianglen.com/Equip/) to see rendered changes
