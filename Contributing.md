@@ -8,9 +8,9 @@ All pages of the wiki are written in Markdown, which is a simply text-to-HTML co
 
 **Currently, you must be a contributor to bglen/ProjectSource in order to edit the Wiki. Contact the admins if you want to edit the wiki.**  
 
-Notes for Terry: 
-1.) Open repo in Github desktop and Sublime
-2.) Edit code in sublime, click save
-3.) Commit via Github Desktop
-4.) Push to origin via Github Desktop
+Notes for Terry:   
+1.) Open repo in Github desktop and Sublime  
+2.) Edit code in sublime, click save  
+3.) Commit via Github Desktop  
+4.) Push to origin via Github Desktop  
 5.) Go to site to see rendered changes
